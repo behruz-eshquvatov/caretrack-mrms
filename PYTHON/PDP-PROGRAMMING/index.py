@@ -12,3 +12,4 @@ vegetables.pop(1) # deletes the last element
 vegetables.append('tomato') # add the last item [carrot, potato, tomato, tomato]
 vegetables.insert(0, "apple") # at the index showed at first parameter  we will add am element showed in second parameter
 print(vegetables)
+
