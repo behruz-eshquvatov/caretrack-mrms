@@ -1,0 +1,84 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+p {
+   text-transform: uppercase;
+   font-weight: 900;
+   color: blue;  
+}
+
+
+/* backgrounds => orqa fon */
+
+/* background-image: url(rasm link); */
+/* background-size: cover; butun erkanga rasm fon qo'yadi */
+/* background-attachment:fixed; fon rasmni qotirib qo'yadi */
+/* background-position: center; markazga posizitsiyalaydi */
+/* background: linear-gradient(gradus, rang, rang, ....., rang); */
+/* background: radial-gradient(rang, rang); */
+
+
+section{
+   min-height: 100vh;
+}
+.hero{
+   /* background: linear-gradient(0deg, crimson, orange, blue); */
+   background: radial-gradient(black, #ccc);
+}
+.about{
+   background-image: url(https://www.businessdestinations.com/wp-content/uploads/2017/08/E042_rt.jpg);
+   background-size: cover;
+   background-position: center;
+   /* background-attachment: fixed; */
+}
+.service{
+   background-image: url(https://i.pinimg.com/originals/59/69/84/59698460a33a71e42ddf46e185e17737.gif);
+   background-size: cover;
+   background-position: center;
+   /* background-attachment: fixed; */
+}
+
+
+
+/* padding ichki boshliq */
+/* margin tashqi boshliq */
+
+/* margin: (y)px (x)px */
+/* padding: (y)px (x)px */
+
+/* margin: (top)px (right)px (bottom)px (left)px*/
+/* padding: (top)px (right)px (bottom)px (left)px*/
+
+
+/* margin: 10px 20px 24x; */
+/* margin: (top)px (x)px (bottom)px */
+
+/* margin-left:20px; */
+/* margin-top:10px; */
+/* margin-right:20px; */
+/* margin-bottom:24px; */
+
+
+
+button{
+   padding: 16px 48px;
+   text-transform: uppercase;
+   font-size: 20px;
+   background: linear-gradient(45deg, crimson, orange);
+   color: aliceblue;
+   margin-left: 50px;
+   margin-top: 40px;
+
+   /* border=>chegara */
+   /* border: none; => borderni yoqqiladi */
+   /* border: width type color; */
+   /* border: 1px solid blue; */
+   border: none;
+   /* border-left: 1px solid blue; */
+   /* border-radius: qirrani silliqlash */
+   border-radius: 40px;
+
+   cursor: progress;
+}

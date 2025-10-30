@@ -1,0 +1,2102 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Huquqiy Maslahat - Professional Yuridik Xizmatlar</title>
+    <style>
+      /* Global Styles */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      :root {
+        --primary: #1a3a5f;
+        --secondary: #2c5c8a;
+        --accent: #e63946;
+        --light: #f8f9fa;
+        --dark: #212529;
+        --gray: #6c757d;
+      }
+
+      body {
+        line-height: 1.6;
+        color: var(--dark);
+        background-color: var(--light);
+      }
+
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 12px 24px;
+        background-color: var(--accent);
+        color: white;
+        text-decoration: none;
+        border-radius: 4px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border: none;
+        cursor: pointer;
+      }
+
+      .btn:hover {
+        background-color: #c1121f;
+        transform: translateY(-2px);
+      }
+
+      .btn-outline {
+        background-color: transparent;
+        border: 2px solid var(--primary);
+        color: var(--primary);
+      }
+
+      .btn-outline:hover {
+        background-color: var(--primary);
+        color: white;
+      }
+
+      section {
+        padding: 80px 0;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        margin-bottom: 1rem;
+        line-height: 1.2;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+      }
+
+      h2 {
+        font-size: 2rem;
+        text-align: center;
+        margin-bottom: 3rem;
+        position: relative;
+      }
+
+      h2:after {
+        content: "";
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background-color: var(--accent);
+      }
+
+      p {
+        margin-bottom: 1rem;
+      }
+
+      /* Header Styles */
+      header {
+        background-color: white;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 0;
+      }
+
+      .logo {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--primary);
+        text-decoration: none;
+      }
+
+      .logo span {
+        color: var(--accent);
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+        align-items: center;
+      }
+
+      nav ul li {
+        margin-left: 30px;
+      }
+
+      nav ul li a {
+        text-decoration: none;
+        color: var(--dark);
+        font-weight: 500;
+        transition: color 0.3s ease;
+      }
+
+      nav ul li a:hover {
+        color: var(--accent);
+      }
+
+      .mobile-menu {
+        display: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: linear-gradient(
+            rgba(26, 58, 95, 0.8),
+            rgba(26, 58, 95, 0.9)
+          ),
+          url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80");
+        background-size: cover;
+        background-position: center;
+        color: white;
+        padding: 150px 0 100px;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        max-width: 700px;
+        margin: 0 auto 2rem;
+      }
+
+      .hero-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 2rem;
+      }
+
+      /* About Section */
+      .about {
+        background-color: white;
+      }
+
+      .about-content {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+      }
+
+      .about-text {
+        flex: 1;
+      }
+
+      .about-image {
+        flex: 1;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .about-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .stats {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 2rem;
+      }
+
+      .stat-item {
+        text-align: center;
+      }
+
+      .stat-number {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--primary);
+      }
+
+      .stat-text {
+        font-size: 1rem;
+        color: var(--gray);
+      }
+
+      /* Services Section */
+      .services {
+        background-color: #f8f9fa;
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+      }
+
+      .service-card {
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s ease;
+      }
+
+      .service-card:hover {
+        transform: translateY(-10px);
+      }
+
+      .service-icon {
+        background-color: var(--primary);
+        color: white;
+        font-size: 2rem;
+        padding: 20px;
+        text-align: center;
+      }
+
+      .service-content {
+        padding: 25px;
+      }
+
+      .service-content h3 {
+        color: var(--primary);
+        margin-bottom: 15px;
+      }
+
+      /* AI Chat Bot Section */
+      .chatbot {
+        background-color: white;
+      }
+
+      .chatbot-container {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+      }
+
+      .chatbot-info {
+        flex: 1;
+      }
+
+      .chatbot-window {
+        flex: 1;
+        background-color: #f8f9fa;
+        border-radius: 10px;
+        padding: 25px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .chat-header {
+        background-color: var(--primary);
+        color: white;
+        padding: 15px;
+        border-radius: 8px 8px 0 0;
+        margin: -25px -25px 20px;
+        text-align: center;
+      }
+
+      .chat-messages {
+        height: 300px;
+        overflow-y: auto;
+        margin-bottom: 20px;
+        padding: 10px;
+        border: 1px solid #e9ecef;
+        border-radius: 8px;
+        background-color: white;
+      }
+
+      .message {
+        margin-bottom: 15px;
+        padding: 10px 15px;
+        border-radius: 20px;
+        max-width: 80%;
+      }
+
+      .bot-message {
+        background-color: #e9ecef;
+        border-bottom-left-radius: 5px;
+        align-self: flex-start;
+      }
+
+      .user-message {
+        background-color: var(--primary);
+        color: white;
+        border-bottom-right-radius: 5px;
+        margin-left: auto;
+      }
+
+      .chat-input {
+        display: flex;
+        gap: 10px;
+      }
+
+      .chat-input input {
+        flex: 1;
+        padding: 12px 15px;
+        border: 1px solid #e9ecef;
+        border-radius: 4px;
+        font-size: 1rem;
+      }
+
+      /* Footer */
+      footer {
+        background-color: var(--primary);
+        color: white;
+        padding: 60px 0 30px;
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        margin-bottom: 40px;
+      }
+
+      .footer-column h3 {
+        font-size: 1.3rem;
+        margin-bottom: 20px;
+        position: relative;
+        padding-bottom: 10px;
+      }
+
+      .footer-column h3:after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 50px;
+        height: 2px;
+        background-color: var(--accent);
+      }
+
+      .footer-column ul {
+        list-style: none;
+      }
+
+      .footer-column ul li {
+        margin-bottom: 10px;
+      }
+
+      .footer-column ul li a {
+        color: #ddd;
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      .footer-column ul li a:hover {
+        color: white;
+      }
+
+      .copyright {
+        text-align: center;
+        padding-top: 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        font-size: 0.9rem;
+        color: #ddd;
+      }
+
+      /* Responsive Styles */
+      @media (max-width: 992px) {
+        .about-content,
+        .chatbot-container {
+          flex-direction: column;
+        }
+
+        h1 {
+          font-size: 2.2rem;
+        }
+
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+      }
+
+      @media (max-width: 768px) {
+        nav {
+          display: none;
+        }
+
+        .mobile-menu {
+          display: block;
+        }
+
+        .hero-buttons {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .hero-buttons .btn {
+          width: 100%;
+          max-width: 300px;
+        }
+
+        .stats {
+          flex-direction: column;
+          gap: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="container header-container">
+        <a href="#" class="logo">Huquqiy <span>Maslahat</span></a>
+        <nav>
+          <ul>
+            <li><a href="#">Bosh Sahifa</a></li>
+            <li><a href="#about">Biz Haqimizda</a></li>
+            <li><a href="#services">Xizmatlar</a></li>
+            <li><a href="#chatbot">AI Yordamchi</a></li>
+            <li><a href="#" class="btn">Bog'lanish</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-menu">☰</div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <h1>Professional Huquqiy Yordam</h1>
+        <p>
+          Bizning tajribali yuristlarimiz sizga har qanday huquqiy masalada
+          ishonchli va professional yordam ko'rsatishga tayyor. Ishonch, tajriba
+          va natija - bu bizning asosiy tamoyillarimiz.
+        </p>
+        <div class="hero-buttons">
+          <a href="#chatbot" class="btn">Bepul Maslahat Olish</a>
+          <a href="#services" class="btn btn-outline">Xizmatlarimiz</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>Biz Haqimizda</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              Huquqiy Maslahat kompaniyasi 2010-yildan beri mijozlarga yuqori
+              sifatli huquqiy xizmatlar ko'rsatib kelmoqda. Bizning jamoamiz
+              turli sohalarda keng tajribaga ega mutaxassislardan iborat.
+            </p>
+            <p>
+              Bizning maqsadimiz - har bir mijozning huquqiy muammolarini hal
+              qilishda ularga sifatli, o'z vaqtida va samarali yordam
+              ko'rsatish. Biz har qanday murakkab vaziyatda ham eng yaxshi
+              yechimni topishga intilamiz.
+            </p>
+            <div class="stats">
+              <div class="stat-item">
+                <div class="stat-number">13+</div>
+                <div class="stat-text">Yillik Tajriba</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">5000+</div>
+                <div class="stat-text">Muvaffaqiyatli Ishlar</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">25+</div>
+                <div class="stat-text">Mutaxassislar</div>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1589391886645-d51941baf7fb?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+              alt="Law Office"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2>Xizmatlarimiz</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">⚖️</div>
+            <div class="service-content">
+              <h3>Fuqarolik Ishlari</h3>
+              <p>
+                Turar-joy, meros, nikoh va oila, shartnomalar bo'yicha huquqiy
+                maslahat va vakillik xizmatlari.
+              </p>
+              <a href="#" class="btn">Batafsil</a>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🏢</div>
+            <div class="service-content">
+              <h3>Korporativ Huquq</h3>
+              <p>
+                Kompaniya tashkil etish, biznes shartnomalari, korporativ
+                nizolar va soliq masalalari bo'yicha yordam.
+              </p>
+              <a href="#" class="btn">Batafsil</a>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🚔</div>
+            <div class="service-content">
+              <h3>Jinoyat Ishlari</h3>
+              <p>
+                Jinoyat ishlari bo'yicha himoya, tergov va sud jarayonlarida
+                huquqiy yordam ko'rsatish.
+              </p>
+              <a href="#" class="btn">Batafsil</a>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">💼</div>
+            <div class="service-content">
+              <h3>Mehnat Huquqi</h3>
+              <p>
+                Mehnat munosabatlari, ishdan bo'shatish, mehnat shartnomalari va
+                mehnat nizolari bo'yicha maslahat.
+              </p>
+              <a href="#" class="btn">Batafsil</a>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🏠</div>
+            <div class="service-content">
+              <h3>Yer va Ko'chmas Mulk</h3>
+              <p>
+                Yer va ko'chmas mulk bitimlari, qayd etish, ijaraga olish va
+                sotish bo'yicha huquqiy yordam.
+              </p>
+              <a href="#" class="btn">Batafsil</a>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🌐</div>
+            <div class="service-content">
+              <h3>Intellektual Mulk</h3>
+              <p>
+                Savdo belgilari, patentlar, mualliflik huquqi va boshqa
+                intellektual mulk huquqlari bo'yicha xizmatlar.
+              </p>
+              <a href="#" class="btn">Batafsil</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI CHAT BOT -->
+    <section id="chatbot" class="chatbot">
+      <div class="container">
+        <h2>AI Huquqiy Yordamchi</h2>
+        <div class="chatbot-container">
+          <div class="chatbot-info">
+            <h3>Tezkor va Bepul Huquqiy Maslahat</h3>
+            <p>
+              Bizning sun'iy intellekt asosidagi yordamchimiz sizga 24/7 huquqiy
+              savollaringizga javob beradi va dastlabki maslahat ko'rsatadi.
+            </p>
+            <p>Yordamchi quyidagi sohalarda maslahat bera oladi:</p>
+            <ul>
+              <li>Fuqarolik huquqi masalalari</li>
+              <li>Mehnat munosabatlari</li>
+              <li>Mulk huquqi</li>
+              <li>Biznes shartnomalari</li>
+              <li>Oilaviy huquq</li>
+            </ul>
+            <p>
+              Murakkab holatlarda biz sizni mutaxassis yuristimiz bilan
+              bog'laymiz.
+            </p>
+          </div>
+          <div class="chatbot-window">
+            <div class="chat-header">
+              <h3>Huquqiy Yordamchi</h3>
+            </div>
+            <div class="chat-messages">
+              <div class="message bot-message">
+                Assalomu alaykum! Men huquqiy yordamchiman. Sizga qanday yordam
+                bera olaman?
+              </div>
+              <div class="message user-message">
+                Meni ishdan bo'shatishmoqchi, nima qilishim kerak?
+              </div>
+              <div class="message bot-message">
+                Ishdan bo'shatish Mehnat kodeksiga muvofiq amalga oshirilishi
+                kerak. Qaysi asosda bo'shatishmoqchi? Qancha vaqtdan beri
+                ishlaysiz?
+              </div>
+            </div>
+            <div class="chat-input">
+              <input type="text" placeholder="Savolingizni yozing..." />
+              <button class="btn">Yuborish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- STATISTICS & AWARDS SECTION -->
+    <section id="statistics" class="statistics-awards">
+      <div class="container">
+        <h2>Eng Faol Foydalanuvchilar</h2>
+        <p class="section-subtitle">
+          Huquqiy maslahat platformamizning eng aktiv a'zolari
+        </p>
+
+        <div class="stats-container">
+          <div class="top-users">
+            <div class="user-card first-place">
+              <div class="user-rank">1</div>
+              <div class="user-avatar">
+                <img
+                  src="https://randomuser.me/api/portraits/men/32.jpg"
+                  alt="User Avatar"
+                />
+                <div class="crown">👑</div>
+              </div>
+              <div class="user-info">
+                <h3>Azizbek Ismoilov</h3>
+                <p class="user-title">Huquqshunos</p>
+                <div class="user-stats">
+                  <span class="stat">124 maslahat</span>
+                  <span class="stat">98% baho</span>
+                </div>
+              </div>
+              <div class="user-award">
+                <div class="trophy">🏆</div>
+                <p>Oltin mukofot</p>
+              </div>
+            </div>
+
+            <div class="user-card second-place">
+              <div class="user-rank">2</div>
+              <div class="user-avatar">
+                <img
+                  src="https://randomuser.me/api/portraits/women/44.jpg"
+                  alt="User Avatar"
+                />
+              </div>
+              <div class="user-info">
+                <h3>Dilnoza Xolmirzayeva</h3>
+                <p class="user-title">Advokat</p>
+                <div class="user-stats">
+                  <span class="stat">98 maslahat</span>
+                  <span class="stat">96% baho</span>
+                </div>
+              </div>
+              <div class="user-award">
+                <div class="trophy">🥈</div>
+                <p>Kumush mukofot</p>
+              </div>
+            </div>
+
+            <div class="user-card third-place">
+              <div class="user-rank">3</div>
+              <div class="user-avatar">
+                <img
+                  src="https://randomuser.me/api/portraits/men/67.jpg"
+                  alt="User Avatar"
+                />
+              </div>
+              <div class="user-info">
+                <h3>Javohir Tursunov</h3>
+                <p class="user-title">Yurist</p>
+                <div class="user-stats">
+                  <span class="stat">87 maslahat</span>
+                  <span class="stat">95% baho</span>
+                </div>
+              </div>
+              <div class="user-award">
+                <div class="trophy">🥉</div>
+                <p>Bronza mukofot</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="other-users">
+            <h3>Boshqa faol foydalanuvchilar</h3>
+            <div class="users-grid">
+              <div class="user-item">
+                <div class="user-rank">4</div>
+                <div class="user-avatar small">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/68.jpg"
+                    alt="User Avatar"
+                  />
+                </div>
+                <div class="user-details">
+                  <h4>Madina Karimova</h4>
+                  <p>76 maslahat • 94% baho</p>
+                </div>
+                <div class="user-badge">⭐</div>
+              </div>
+
+              <div class="user-item">
+                <div class="user-rank">5</div>
+                <div class="user-avatar small">
+                  <img
+                    src="https://randomuser.me/api/portraits/men/75.jpg"
+                    alt="User Avatar"
+                  />
+                </div>
+                <div class="user-details">
+                  <h4>Shavkat Yusupov</h4>
+                  <p>72 maslahat • 93% baho</p>
+                </div>
+                <div class="user-badge">⭐</div>
+              </div>
+
+              <div class="user-item">
+                <div class="user-rank">6</div>
+                <div class="user-avatar small">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/26.jpg"
+                    alt="User Avatar"
+                  />
+                </div>
+                <div class="user-details">
+                  <h4>Zarina Abdurahmonova</h4>
+                  <p>68 maslahat • 92% baho</p>
+                </div>
+                <div class="user-badge">⭐</div>
+              </div>
+
+              <div class="user-item">
+                <div class="user-rank">7</div>
+                <div class="user-avatar small">
+                  <img
+                    src="https://randomuser.me/api/portraits/men/81.jpg"
+                    alt="User Avatar"
+                  />
+                </div>
+                <div class="user-details">
+                  <h4>Farrux Sobirov</h4>
+                  <p>65 maslahat • 91% baho</p>
+                </div>
+                <div class="user-badge">⭐</div>
+              </div>
+
+              <div class="user-item">
+                <div class="user-rank">8</div>
+                <div class="user-avatar small">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/63.jpg"
+                    alt="User Avatar"
+                  />
+                </div>
+                <div class="user-details">
+                  <h4>Gulnora Xamidova</h4>
+                  <p>61 maslahat • 90% baho</p>
+                </div>
+                <div class="user-badge">⭐</div>
+              </div>
+
+              <div class="user-item">
+                <div class="user-rank">9</div>
+                <div class="user-avatar small">
+                  <img
+                    src="https://randomuser.me/api/portraits/men/45.jpg"
+                    alt="User Avatar"
+                  />
+                </div>
+                <div class="user-details">
+                  <h4>Rustam Jo'rayev</h4>
+                  <p>58 maslahat • 89% baho</p>
+                </div>
+                <div class="user-badge">⭐</div>
+              </div>
+
+              <div class="user-item">
+                <div class="user-rank">10</div>
+                <div class="user-avatar small">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/52.jpg"
+                    alt="User Avatar"
+                  />
+                </div>
+                <div class="user-details">
+                  <h4>Sevara Isroilova</h4>
+                  <p>54 maslahat • 88% baho</p>
+                </div>
+                <div class="user-badge">⭐</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="platform-stats">
+          <div class="stat-card">
+            <div class="stat-icon">👥</div>
+            <div class="stat-number" data-count="12540">0</div>
+            <div class="stat-label">Ro'yxatdan o'tgan foydalanuvchilar</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">💬</div>
+            <div class="stat-number" data-count="8765">0</div>
+            <div class="stat-label">Berilgan maslahatlar</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">⭐</div>
+            <div class="stat-number" data-count="94">0</div>
+            <div class="stat-label">O'rtacha baho</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">🏆</div>
+            <div class="stat-number" data-count="156">0</div>
+            <div class="stat-label">Mukofotlangan mutaxassislar</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      /* Statistics & Awards Section Styles */
+      .statistics-awards {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        padding: 80px 0;
+      }
+
+      .section-subtitle {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto 50px;
+        color: var(--gray);
+        font-size: 1.1rem;
+      }
+
+      .stats-container {
+        margin-bottom: 60px;
+      }
+
+      .top-users {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-bottom: 50px;
+        flex-wrap: wrap;
+      }
+
+      .user-card {
+        background: white;
+        border-radius: 12px;
+        padding: 25px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        text-align: center;
+        position: relative;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        flex: 1;
+        min-width: 280px;
+        max-width: 320px;
+      }
+
+      .user-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+      }
+
+      .first-place {
+        border-top: 5px solid gold;
+        order: 2;
+        transform: scale(1.05);
+        z-index: 3;
+      }
+
+      .second-place {
+        border-top: 5px solid silver;
+        order: 1;
+      }
+
+      .third-place {
+        border-top: 5px solid #cd7f32;
+        order: 3;
+      }
+
+      .user-rank {
+        position: absolute;
+        top: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: var(--primary);
+        color: white;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        font-size: 0.9rem;
+      }
+
+      .user-avatar {
+        position: relative;
+        width: 100px;
+        height: 100px;
+        margin: 0 auto 15px;
+      }
+
+      .user-avatar img {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 4px solid #e9ecef;
+      }
+
+      .user-avatar.small {
+        width: 50px;
+        height: 50px;
+      }
+
+      .user-avatar.small img {
+        border-width: 2px;
+      }
+
+      .crown {
+        position: absolute;
+        top: -10px;
+        right: -5px;
+        font-size: 1.8rem;
+        animation: glow 2s infinite alternate;
+      }
+
+      @keyframes glow {
+        from {
+          transform: scale(1);
+        }
+        to {
+          transform: scale(1.1);
+        }
+      }
+
+      .user-info h3 {
+        margin-bottom: 5px;
+        color: var(--primary);
+      }
+
+      .user-title {
+        color: var(--gray);
+        font-size: 0.9rem;
+        margin-bottom: 15px;
+      }
+
+      .user-stats {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 15px;
+      }
+
+      .user-stats .stat {
+        background: #f8f9fa;
+        padding: 5px 10px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        color: var(--dark);
+      }
+
+      .user-award {
+        margin-top: 15px;
+        padding-top: 15px;
+        border-top: 1px solid #e9ecef;
+      }
+
+      .trophy {
+        font-size: 2rem;
+        margin-bottom: 5px;
+      }
+
+      .user-award p {
+        font-size: 0.9rem;
+        color: var(--gray);
+        margin: 0;
+      }
+
+      .other-users {
+        background: white;
+        border-radius: 12px;
+        padding: 30px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+      }
+
+      .other-users h3 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: var(--primary);
+      }
+
+      .users-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 15px;
+      }
+
+      .user-item {
+        display: flex;
+        align-items: center;
+        padding: 15px;
+        border-radius: 8px;
+        background: #f8f9fa;
+        transition: background 0.3s ease;
+      }
+
+      .user-item:hover {
+        background: #e9ecef;
+      }
+
+      .user-item .user-rank {
+        position: static;
+        transform: none;
+        margin-right: 15px;
+        background: var(--secondary);
+      }
+
+      .user-details {
+        flex: 1;
+      }
+
+      .user-details h4 {
+        margin: 0 0 5px;
+        font-size: 1rem;
+      }
+
+      .user-details p {
+        margin: 0;
+        font-size: 0.8rem;
+        color: var(--gray);
+      }
+
+      .user-badge {
+        font-size: 1.2rem;
+      }
+
+      .platform-stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 25px;
+      }
+
+      .stat-card {
+        background: white;
+        border-radius: 10px;
+        padding: 30px 20px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s ease;
+      }
+
+      .stat-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .stat-icon {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+      }
+
+      .stat-number {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--primary);
+        margin-bottom: 10px;
+      }
+
+      .stat-label {
+        color: var(--gray);
+        font-size: 0.9rem;
+      }
+
+      /* Responsive Styles */
+      @media (max-width: 992px) {
+        .first-place {
+          transform: none;
+          order: 1;
+        }
+
+        .second-place {
+          order: 2;
+        }
+
+        .third-place {
+          order: 3;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .top-users {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .user-card {
+          width: 100%;
+          max-width: 400px;
+        }
+
+        .users-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+    <!-- PREMIUM PLANS SECTION -->
+    <section id="plans" class="premium-plans">
+      <div class="container">
+        <h2>Tarif Rejalar</h2>
+        <p class="section-subtitle">
+          O'zingizga mos tarifni tanlang va huquqiy yordamdan to'liq foydalaning
+        </p>
+
+        <div class="plans-toggle">
+          <button class="toggle-btn active" data-plan="monthly">Oylik</button>
+          <button class="toggle-btn" data-plan="yearly">
+            Yillik (30% tejang)
+          </button>
+        </div>
+
+        <div class="plans-container">
+          <div class="plan-card free-plan">
+            <div class="plan-header">
+              <h3>Bepul</h3>
+              <div class="plan-price">
+                <span class="price">0</span>
+                <span class="period">so'm/oy</span>
+              </div>
+              <p>Asosiy huquqiy yordam</p>
+            </div>
+            <div class="plan-features">
+              <ul>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>AI yordamchidan cheklangan foydalanish</span>
+                </li>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>Kuniga 3 ta savol</span>
+                </li>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>Umumiy huquqiy ma'lumotlar</span>
+                </li>
+                <li class="feature disabled">
+                  <span class="check">✗</span>
+                  <span>Shaxsiy yurist bilan maslahat</span>
+                </li>
+                <li class="feature disabled">
+                  <span class="check">✗</span>
+                  <span>Shartnoma tayyorlash</span>
+                </li>
+                <li class="feature disabled">
+                  <span class="check">✗</span>
+                  <span>24/7 qo'llab-quvvatlash</span>
+                </li>
+              </ul>
+            </div>
+            <div class="plan-footer">
+              <button class="plan-btn free-btn">Hozir boshlash</button>
+            </div>
+          </div>
+
+          <div class="plan-card pro-plan featured">
+            <div class="plan-badge">Eng mashhur</div>
+            <div class="plan-header">
+              <h3>Professional</h3>
+              <div class="plan-price">
+                <span class="price monthly-price">49,000</span>
+                <span class="price yearly-price" style="display: none"
+                  >34,300</span
+                >
+                <span class="period">so'm/oy</span>
+              </div>
+              <p>Yakka tartibdagi yurist yordami</p>
+            </div>
+            <div class="plan-features">
+              <ul>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>Cheksiz AI yordamchi</span>
+                </li>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>Cheksiz savollar</span>
+                </li>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>Batafsil huquqiy tahlil</span>
+                </li>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>Oylik 2 ta yurist maslahati</span>
+                </li>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>Oddiy shartnoma tayyorlash</span>
+                </li>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>16/7 qo'llab-quvvatlash</span>
+                </li>
+              </ul>
+            </div>
+            <div class="plan-footer">
+              <button class="plan-btn pro-btn">Sinovni boshlash</button>
+            </div>
+          </div>
+
+          <div class="plan-card business-plan">
+            <div class="plan-header">
+              <h3>Biznes</h3>
+              <div class="plan-price">
+                <span class="price monthly-price">99,000</span>
+                <span class="price yearly-price" style="display: none"
+                  >69,300</span
+                >
+                <span class="period">so'm/oy</span>
+              </div>
+              <p>Korporativ ehtiyojlar uchun</p>
+            </div>
+            <div class="plan-features">
+              <ul>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>Har bir savolga professional yuristlardan videoda tushuntirilgan javoblar</span>
+                </li>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>Yangi chiqqan qonunlarni eslatib turadi</span>
+                </li>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>Cheksiz yurist maslahati</span>
+                </li>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>Murakkab shartnomalar tayyorlash</span>
+                </li>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>Har bir qonunning tushuntirilgan videodarslari</span>
+                </li>
+                <li class="feature">
+                  <span class="check">✓</span>
+                  <span>24/7 prioritet qo'llab-quvvatlash</span>
+                </li>
+              </ul>
+            </div>
+            <div class="plan-footer">
+              <button class="plan-btn business-btn">Biznesni boshlash</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="plan-comparison">
+          <h3>Tariflarni solishtirish</h3>
+          <div class="comparison-table">
+            <div class="comparison-header">
+              <div class="feature-name">Imkoniyatlar</div>
+              <div class="plan-name">Bepul</div>
+              <div class="plan-name">Professional</div>
+              <div class="plan-name">Biznes</div>
+            </div>
+            <div class="comparison-row">
+              <div class="feature-name">AI yordamchi</div>
+              <div class="plan-feature">Kuniga 3 ta</div>
+              <div class="plan-feature">Cheksiz</div>
+              <div class="plan-feature">Cheksiz</div>
+            </div>
+            <div class="comparison-row">
+              <div class="feature-name">Yurist maslahati</div>
+              <div class="plan-feature">-</div>
+              <div class="plan-feature">Oylik 2 ta</div>
+              <div class="plan-feature">Cheksiz</div>
+            </div>
+            <div class="comparison-row">
+              <div class="feature-name">Shartnoma tayyorlash</div>
+              <div class="plan-feature">-</div>
+              <div class="plan-feature">Oddiy</div>
+              <div class="plan-feature">Barcha turdagi</div>
+            </div>
+            <div class="comparison-row">
+              <div class="feature-name">Qo'llab-quvvatlash</div>
+              <div class="plan-feature">Ish vaqtida</div>
+              <div class="plan-feature">16/7</div>
+              <div class="plan-feature">24/7 prioritet</div>
+            </div>
+            <div class="comparison-row">
+              <div class="feature-name">Foydalanuvchilar</div>
+              <div class="plan-feature">1</div>
+              <div class="plan-feature">1</div>
+              <div class="plan-feature">5 gacha</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      /* Premium Plans Section Styles */
+      .premium-plans {
+        background-color: white;
+        padding: 80px 0;
+      }
+
+      .plans-toggle {
+        display: flex;
+        justify-content: center;
+        background: #f8f9fa;
+        border-radius: 50px;
+        padding: 5px;
+        margin: 0 auto 50px;
+        max-width: 400px;
+      }
+
+      .toggle-btn {
+        padding: 12px 25px;
+        border: none;
+        background: transparent;
+        border-radius: 50px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        flex: 1;
+      }
+
+      .toggle-btn.active {
+        background: var(--primary);
+        color: white;
+      }
+
+      .plans-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        margin-bottom: 60px;
+      }
+
+      .plan-card {
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        padding: 0;
+        position: relative;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border: 2px solid #f8f9fa;
+      }
+
+      .plan-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+      }
+
+      .plan-card.featured {
+        border-color: var(--primary);
+        transform: scale(1.05);
+      }
+
+      .plan-card.featured:hover {
+        transform: scale(1.05) translateY(-10px);
+      }
+
+      .plan-badge {
+        position: absolute;
+        top: -12px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: var(--accent);
+        color: white;
+        padding: 6px 20px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 600;
+      }
+
+      .plan-header {
+        padding: 30px 30px 20px;
+        text-align: center;
+        border-bottom: 1px solid #f0f0f0;
+      }
+
+      .plan-header h3 {
+        font-size: 1.5rem;
+        color: var(--primary);
+        margin-bottom: 15px;
+      }
+
+      .plan-price {
+        margin-bottom: 10px;
+      }
+
+      .price {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--dark);
+      }
+
+      .period {
+        font-size: 1rem;
+        color: var(--gray);
+      }
+
+      .plan-header p {
+        color: var(--gray);
+        margin: 0;
+      }
+
+      .plan-features {
+        padding: 25px 30px;
+      }
+
+      .plan-features ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .feature {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 15px;
+      }
+
+      .check {
+        margin-right: 10px;
+        font-weight: bold;
+        min-width: 20px;
+      }
+
+      .feature:not(.disabled) .check {
+        color: #28a745;
+      }
+
+      .feature.disabled .check {
+        color: #dc3545;
+      }
+
+      .feature.disabled {
+        color: var(--gray);
+      }
+
+      .plan-footer {
+        padding: 0 30px 30px;
+      }
+
+      .plan-btn {
+        width: 100%;
+        padding: 15px;
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .free-btn {
+        background: #f8f9fa;
+        color: var(--dark);
+      }
+
+      .free-btn:hover {
+        background: #e9ecef;
+      }
+
+      .pro-btn {
+        background: var(--primary);
+        color: white;
+      }
+
+      .pro-btn:hover {
+        background: var(--secondary);
+      }
+
+      .business-btn {
+        background: var(--dark);
+        color: white;
+      }
+
+      .business-btn:hover {
+        background: #495057;
+      }
+
+      .plan-comparison {
+        background: #f8f9fa;
+        border-radius: 15px;
+        padding: 40px;
+      }
+
+      .plan-comparison h3 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: var(--primary);
+      }
+
+      .comparison-table {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 0;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      }
+
+      .comparison-header {
+        display: contents;
+      }
+
+      .comparison-header > div {
+        background: var(--primary);
+        color: white;
+        padding: 20px;
+        font-weight: 600;
+        text-align: center;
+      }
+
+      .comparison-row {
+        display: contents;
+      }
+
+      .comparison-row > div {
+        padding: 15px 20px;
+        background: white;
+        border-bottom: 1px solid #f0f0f0;
+        display: flex;
+        align-items: center;
+      }
+
+      .comparison-row:nth-child(even) > div {
+        background: #f8f9fa;
+      }
+
+      .feature-name {
+        font-weight: 600;
+      }
+
+      .plan-feature {
+        justify-content: center;
+        text-align: center;
+      }
+
+      /* Responsive Styles */
+      @media (max-width: 992px) {
+        .plan-card.featured {
+          transform: none;
+        }
+
+        .plan-card.featured:hover {
+          transform: translateY(-10px);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .plans-container {
+          grid-template-columns: 1fr;
+          max-width: 400px;
+          margin-left: auto;
+          margin-right: auto;
+        }
+
+        .comparison-table {
+          grid-template-columns: 1fr;
+          display: block;
+        }
+
+        .comparison-header {
+          display: none;
+        }
+
+        .comparison-row {
+          display: flex;
+          flex-wrap: wrap;
+          margin-bottom: 15px;
+          background: white;
+          border-radius: 8px;
+          overflow: hidden;
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .comparison-row > div {
+          width: 100%;
+          justify-content: space-between;
+          border-bottom: none;
+        }
+
+        .comparison-row > div:first-child {
+          background: #f8f9fa;
+          font-weight: 600;
+        }
+
+        .plan-comparison {
+          padding: 25px;
+        }
+      }
+    </style>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>Huquqiy Maslahat</h3>
+            <p>
+              Bizning kompaniya mijozlarga yuqori sifatli huquqiy xizmatlar
+              ko'rsatishga bag'ishlangan. Ishonch, tajriba va natija - bu
+              bizning asosiy tamoyillarimiz.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h3>Tez Havolalar</h3>
+            <ul>
+              <li><a href="#">Bosh Sahifa</a></li>
+              <li><a href="#about">Biz Haqimizda</a></li>
+              <li><a href="#services">Xizmatlar</a></li>
+              <li><a href="#chatbot">AI Yordamchi</a></li>
+              <li><a href="#">Bog'lanish</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Xizmatlar</h3>
+            <ul>
+              <li><a href="#">Fuqarolik Ishlari</a></li>
+              <li><a href="#">Korporativ Huquq</a></li>
+              <li><a href="#">Jinoyat Ishlari</a></li>
+              <li><a href="#">Mehnat Huquqi</a></li>
+              <li><a href="#">Yer va Ko'chmas Mulk</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Bog'lanish</h3>
+            <ul>
+              <li>Manzil: Toshkent sh., Yunusobod t., 12-uy</li>
+              <li>Telefon: +998 71 123 45 67</li>
+              <li>Email: info@huquqiy-maslahat.uz</li>
+              <li>Ish vaqti: Dushanba-Juma 9:00-18:00</li>
+            </ul>
+          </div>
+        </div>
+        <div class="copyright">
+          &copy; 2025 Huquqiy Maslahat. Barcha huquqlar himoyalangan.
+        </div>
+      </div>
+    </footer>
+    <script>
+      // Mobile Menu Toggle
+      document
+        .querySelector(".mobile-menu")
+        .addEventListener("click", function () {
+          const nav = document.querySelector("nav");
+          nav.style.display = nav.style.display === "block" ? "none" : "block";
+        });
+
+      // Close mobile menu when clicking on a link
+      document.querySelectorAll("nav a").forEach((link) => {
+        link.addEventListener("click", function () {
+          if (window.innerWidth <= 768) {
+            document.querySelector("nav").style.display = "none";
+          }
+        });
+      });
+
+      // Smooth scrolling for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute("href");
+          if (targetId === "#") return;
+
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            const headerHeight = document.querySelector("header").offsetHeight;
+            const targetPosition = targetElement.offsetTop - headerHeight;
+
+            window.scrollTo({
+              top: targetPosition,
+              behavior: "smooth",
+            });
+          }
+        });
+      });
+
+      // Simple Chatbot Functionality
+      document
+        .querySelector(".chat-input button")
+        .addEventListener("click", sendMessage);
+
+      // Allow sending message with Enter key
+      document
+        .querySelector(".chat-input input")
+        .addEventListener("keypress", function (e) {
+          if (e.key === "Enter") {
+            sendMessage();
+          }
+        });
+
+      function sendMessage() {
+        const input = document.querySelector(".chat-input input");
+        const message = input.value.trim();
+
+        if (message) {
+          // Add user message
+          const messagesContainer = document.querySelector(".chat-messages");
+          const userMessage = document.createElement("div");
+          userMessage.className = "message user-message";
+          userMessage.textContent = message;
+          messagesContainer.appendChild(userMessage);
+
+          // Clear input
+          input.value = "";
+
+          // Show typing indicator
+          const typingIndicator = document.createElement("div");
+          typingIndicator.className = "message bot-message typing-indicator";
+          typingIndicator.innerHTML = "<span></span><span></span><span></span>";
+          typingIndicator.style.fontStyle = "italic";
+          typingIndicator.style.color = "#6c757d";
+          messagesContainer.appendChild(typingIndicator);
+
+          // Scroll to bottom
+          messagesContainer.scrollTop = messagesContainer.scrollHeight;
+
+          // Simulate bot response after a delay
+          setTimeout(function () {
+            // Remove typing indicator
+            messagesContainer.removeChild(typingIndicator);
+
+            // Add bot response
+            const botMessage = document.createElement("div");
+            botMessage.className = "message bot-message";
+
+            // Simple response logic based on keywords
+            const response = generateBotResponse(message);
+            botMessage.textContent = response;
+
+            messagesContainer.appendChild(botMessage);
+
+            // Scroll to bottom
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+          }, 1500);
+        }
+      }
+
+      function generateBotResponse(userMessage) {
+        const lowerMessage = userMessage.toLowerCase();
+
+        // Keyword-based responses
+        if (
+          lowerMessage.includes("ishdan") &&
+          lowerMessage.includes("bo'shatish")
+        ) {
+          return "Ishdan bo'shatish Mehnat kodeksiga muvofiq amalga oshirilishi kerak. Qaysi asosda bo'shatishmoqchi? Qancha vaqtdan beri ishlaysiz? Batafsil ma'lumot berishingiz mumkinmi?";
+        } else if (
+          lowerMessage.includes("meros") ||
+          lowerMessage.includes("voris")
+        ) {
+          return "Meros masalalari Fuqarolik kodeksi bilan tartibga solinadi. Meros qoldiruvchi qachon vafot etgan? Siz qanday darajada vorissiz? Qo'shimcha ma'lumot berishingiz mumkinmi?";
+        } else if (
+          lowerMessage.includes("nikoh") ||
+          lowerMessage.includes("ajrashish")
+        ) {
+          return "Nikoh va ajrashish masalalari Oila kodeksiga asosan hal qilinadi. Qanday vaziyatda yordam kerak? Bolalar bor mi? Mulk masalalari qanday?";
+        } else if (
+          lowerMessage.includes("shartnoma") ||
+          lowerMessage.includes("kelishuv")
+        ) {
+          return "Shartnomalar bo'yicha huquqiy maslahat kerakmi? Qanday turdagi shartnoma haqida gap ketayapti? Savdo, ish yoki boshqa turdagi shartnoma?";
+        } else if (
+          lowerMessage.includes("mulk") ||
+          lowerMessage.includes("uy") ||
+          lowerMessage.includes("kvartira")
+        ) {
+          return "Ko'chmas mulk masalalari bo'yicha yordam kerakmi? Sotib olish, sotish, ijaraga berish yoki boshqa masala?";
+        } else if (
+          lowerMessage.includes("jinoyat") ||
+          lowerMessage.includes("sud")
+        ) {
+          return "Jinoyat ishlari bo'yicha huquqiy yordam kerakmi. Qanday holatda yordam kerak? Ayblanuvchi, jabrlanuvchi yoki guvoh sifatidamisiz?";
+        } else if (
+          lowerMessage.includes("salom") ||
+          lowerMessage.includes("assalom") ||
+          lowerMessage.includes("hello")
+        ) {
+          return "Assalomu alaykum! Huquqiy yordamchiman. Sizga qanday yordam bera olaman?";
+        } else if (
+          lowerMessage.includes("rahmat") ||
+          lowerMessage.includes("tashakkur")
+        ) {
+          return "Rahmat! Agar boshqa savollaringiz bo'lsa, yozishingiz mumkin. Batafsil konsultatsiya uchun +998 71 123 45 67 raqamiga qo'ng'iroq qilishingiz mumkin.";
+        } else {
+          return "Savolingiz uchun rahmat. Aniqroq javob olish uchun qo'shimcha ma'lumot berishingiz mumkinmi? Yoki mutaxassis yuristimiz bilan bog'lanishingiz mumkin: +998 71 123 45 67";
+        }
+      }
+
+      // Form submission handling
+      document.querySelectorAll(".btn").forEach((button) => {
+        button.addEventListener("click", function (e) {
+          if (this.getAttribute("href") === "#") {
+            e.preventDefault();
+            alert(
+              "Rahmat! Tez orada siz bilan bog'lanamiz. Bog'lanish uchun: +998 71 123 45 67"
+            );
+          }
+        });
+      });
+
+      // Header background change on scroll
+      window.addEventListener("scroll", function () {
+        const header = document.querySelector("header");
+        if (window.scrollY > 100) {
+          header.style.backgroundColor = "rgba(255, 255, 255, 0.95)";
+          header.style.backdropFilter = "blur(10px)";
+        } else {
+          header.style.backgroundColor = "white";
+          header.style.backdropFilter = "none";
+        }
+      });
+
+      // Statistics counter animation
+      function animateCounter(element, target, duration) {
+        let start = 0;
+        const increment = target / (duration / 16);
+        const timer = setInterval(() => {
+          start += increment;
+          if (start >= target) {
+            element.textContent = target + "+";
+            clearInterval(timer);
+          } else {
+            element.textContent = Math.floor(start) + "+";
+          }
+        }, 16);
+      }
+
+      // Intersection Observer for counter animation
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const statNumbers = document.querySelectorAll(".stat-number");
+            statNumbers.forEach((stat) => {
+              const target = parseInt(stat.textContent);
+              animateCounter(stat, target, 2000);
+            });
+            observer.disconnect();
+          }
+        });
+      });
+
+      // Observe the stats section
+      const statsSection = document.querySelector(".stats");
+      if (statsSection) {
+        observer.observe(statsSection);
+      }
+
+      // Service cards animation on scroll
+      const serviceObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = "1";
+              entry.target.style.transform = "translateY(0)";
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+
+      document.querySelectorAll(".service-card").forEach((card) => {
+        card.style.opacity = "0";
+        card.style.transform = "translateY(50px)";
+        card.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+        serviceObserver.observe(card);
+      });
+
+      // Chatbot auto-responses for common questions
+      const autoQuestions = [
+        "Ishdan bo'shatish qonunmimi?",
+        "Merosni qanday olish mumkin?",
+        "Ajrashish uchun nima kerak?",
+        "Shartnoma buzilganda nima qilish kerak?",
+      ];
+
+      // Add auto-questions to chat input as placeholder rotation
+      let questionIndex = 0;
+      function rotatePlaceholder() {
+        const input = document.querySelector(".chat-input input");
+        input.placeholder = autoQuestions[questionIndex] + "...";
+        questionIndex = (questionIndex + 1) % autoQuestions.length;
+      }
+
+      // Rotate placeholder every 5 seconds
+      setInterval(rotatePlaceholder, 5000);
+      rotatePlaceholder(); // Initial call
+
+      // Add click handler for auto-questions
+      document
+        .querySelector(".chatbot-info ul")
+        .addEventListener("click", function (e) {
+          if (e.target.tagName === "LI") {
+            const question = e.target.textContent;
+            document.querySelector(".chat-input input").value = question;
+            sendMessage();
+          }
+        });
+
+      console.log(
+        "Huquqiy Maslahat veb-sayti yuklandi. Yordam kerak bo'lsa, +998 71 123 45 67"
+      );
+      // Statistics Counter Animation
+      function animateCounters() {
+        const counters = document.querySelectorAll(".stat-number");
+        const speed = 200; // The lower the slower
+
+        counters.forEach((counter) => {
+          const target = +counter.getAttribute("data-count");
+          const count = +counter.innerText;
+          const increment = target / speed;
+
+          if (count < target) {
+            counter.innerText = Math.ceil(count + increment);
+            setTimeout(() => animateCounters(), 1);
+          } else {
+            counter.innerText = target;
+          }
+        });
+      }
+
+      // Initialize counters when section is in view
+      const statsObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            animateCounters();
+            statsObserver.unobserve(entry.target);
+          }
+        });
+      });
+
+      // Observe the statistics section
+      // const statsSection = document.querySelector(".statistics-awards");
+      // if (statsSection) {
+      //   statsObserver.observe(statsSection);
+      // }
+
+      // Add hover effects to user cards
+      document.querySelectorAll(".user-card").forEach((card) => {
+        card.addEventListener("mouseenter", function () {
+          this.style.transform = this.classList.contains("first-place")
+            ? "translateY(-10px) scale(1.08)"
+            : "translateY(-10px)";
+        });
+
+        card.addEventListener("mouseleave", function () {
+          this.style.transform = this.classList.contains("first-place")
+            ? "scale(1.05)"
+            : "translateY(0)";
+        });
+      });
+
+      // Add click functionality to user items
+      document.querySelectorAll(".user-item").forEach((item) => {
+        item.addEventListener("click", function () {
+          const userName = this.querySelector("h4").textContent;
+          alert(`${userName} profiliga o'tish`);
+          // In a real application, you would navigate to the user's profile
+        });
+      });
+
+      console.log("Statistics and Awards section loaded successfully");
+
+      // Plan Toggle Functionality
+      document.querySelectorAll(".toggle-btn").forEach((btn) => {
+        btn.addEventListener("click", function () {
+          // Update active state
+          document
+            .querySelectorAll(".toggle-btn")
+            .forEach((b) => b.classList.remove("active"));
+          this.classList.add("active");
+
+          // Get selected plan type
+          const planType = this.getAttribute("data-plan");
+
+          // Update prices visibility
+          if (planType === "monthly") {
+            document.querySelectorAll(".monthly-price").forEach((price) => {
+              price.style.display = "inline";
+            });
+            document.querySelectorAll(".yearly-price").forEach((price) => {
+              price.style.display = "none";
+            });
+          } else {
+            document.querySelectorAll(".monthly-price").forEach((price) => {
+              price.style.display = "none";
+            });
+            document.querySelectorAll(".yearly-price").forEach((price) => {
+              price.style.display = "inline";
+            });
+          }
+        });
+      });
+
+      // Plan Button Click Handlers
+      document.querySelectorAll(".plan-btn").forEach((btn) => {
+        btn.addEventListener("click", function () {
+          const planName =
+            this.closest(".plan-card").querySelector("h3").textContent;
+
+          if (planName === "Bepul") {
+            alert(
+              "Bepul tarifni boshlashingiz mumkin! Tez orada siz bilan bog'lanamiz."
+            );
+          } else if (planName === "Professional") {
+            alert(
+              "Professional tarif uchun 7 kunlik sinov davrini boshlaysiz!"
+            );
+          } else {
+            alert(
+              "Biznes tarif uchun ariza qoldiring, mutaxassisimiz siz bilan bog'lanadi."
+            );
+          }
+
+          // In a real application, you would redirect to signup/payment page
+        });
+      });
+
+      // Add animation to plan cards when they come into view
+      const planObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = "1";
+              entry.target.style.transform = "translateY(0)";
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+
+      document.querySelectorAll(".plan-card").forEach((card, index) => {
+        card.style.opacity = "0";
+        card.style.transform = "translateY(30px)";
+        card.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+        card.style.transitionDelay = `${index * 0.1}s`;
+        planObserver.observe(card);
+      });
+
+      console.log("Premium Plans section loaded successfully");
+    </script>
+  </body>
+</html>

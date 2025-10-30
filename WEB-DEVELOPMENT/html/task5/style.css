@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+   font-family: "Montserrat", sans-serif;
+}
+
+body {
+   overflow-x: hidden;
+}
+
+.container {
+   max-width: 1200px;
+   padding: 2%;
+   margin: 0 auto;
+}
+a{
+   text-decoration: none;
+}
+
+/* HEADER STARTS */
+.header {
+   position: absolute;
+   top: 0;
+   left: 0;
+   right: 0;
+   border-bottom: 1px solid #ffffff50;
+}
+.header .container{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 40px;
+}
+.header__logo{
+   color: white;
+   text-transform: uppercase;
+   display: flex;
+   font-size: 20px;
+}
+.header__logo-span{
+   font-weight: 800;
+   opacity: .7;
+}
+.header__menu{
+   display: flex;
+   gap: 32px;
+}
+.header__link{
+   color: aliceblue;
+   text-transform: uppercase;
+   transition: .5s;
+}
+.header__link:hover{
+   color: tomato;
+}
+
+/* HERO STARTS */
+
+.hero {
+   background:
+      linear-gradient(#31008090, #31008090),
+      url(https://4kwallpapers.com/images/wallpapers/chicago-city-7680x4320-18599.jpg);
+   background-size: cover;
+   background-position: center;
+   min-height: 100dvh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   color: white;
+}
+.hero__title{
+   width: 50%;
+   margin: auto;
+   text-transform: uppercase;
+   line-height: 1;
+   font-weight: 800;
+   margin-bottom: 12px;
+}
+.hero__description{
+   max-width: 60%;
+   margin: auto;
+   margin-bottom: 60px;
+}
+.hero__btn{
+   padding: 12px 36px;
+   background-color: tomato;
+   color: white;
+   border: 1px solid tomato;
+   transition: .5s;
+   cursor: pointer;
+}
+.hero__btn:hover{
+   background-color: white;
+   color: tomato;
+}
+
+
+/* CARDS */
+.cards{
+   min-height: 70dvh;
+   display: flex;
+   align-items: center;
+   padding: 100px 0;
+}
+.cards__wrapper{
+   height: 100%;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 32px;
+}
+.cards__item{
+   max-width: calc(100%/3 - 32px);
+   text-align: center;
+}
+.cards i{
+   font-size: 48px;
+   margin-bottom: 12px;
+   color: tomato;
+}
+.cards__item-title{
+   font-size: 18px;
+   margin-bottom: 8px;
+   text-transform: uppercase;
+}
+.cards__item-p{
+   font-size: 14px;
+}

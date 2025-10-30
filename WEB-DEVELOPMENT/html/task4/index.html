@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <style>
+      body{
+         margin: 0;
+         padding: 0;
+         box-sizing: border-box;
+         font-family:'Courier New', Courier, monospace;
+         
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         min-height: 100dvh;
+      }
+      div{
+         max-width: 800px;
+         width: 100%;
+         background-color: lightgoldenrodyellow;
+         padding: 20px;
+      }
+      h1{
+         padding: 0;
+         margin: 0;
+
+         font-size: 32px;
+         margin-bottom: 10px;
+      }
+      h2{
+         font-size: 24px;
+      }
+      table{
+         border-collapse: collapse;
+         border: 1px solid #ccc;
+         width: 100%;
+         text-align: left;
+      }
+      tr, th, td{
+         border: 1px solid #ccc;
+      }
+      th, td{
+         padding: 10px;
+      }
+      thead{
+         background-color: green;
+         color: white;
+      }
+      input, textarea{
+         display: block;
+         max-width: 780px;
+         width: 100%;
+         padding: 10px;
+         margin-bottom: 10px;
+      }
+      button{
+         width: 100%;
+         padding: 10px;
+         color: #fff;
+         background-color: green;
+         border: none;
+      }
+   </style>
+</head>
+<body>
+   <div>
+      <h1>Welcome to My Simple Web Page</h1>
+      <h2>Student Information</h2>
+      <table>
+         <thead>
+            <tr>
+               <th>Name</th>
+               <th>Age</th>
+               <th>Grade</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>Alice</td>
+               <td>20</td>
+               <td>A</td>
+            </tr>
+            <tr>
+               <td>Bob</td>
+               <td>10</td>
+               <td>B</td>
+            </tr>
+            <tr>
+               <td>Charlie</td>
+               <td>22</td>
+               <td>C</td>
+            </tr>
+         </tbody>
+      </table>
+      <h2>Contact Us</h2>
+      <form action="/send">
+         <label for="name">
+            Name:
+         </label>
+         <input type="text">
+         <label for="name">
+            Email:
+         </label>
+         <input type="text">
+         <label for="name">
+            Message:
+         </label>
+         <textarea name="" id="" cols="30" rows="10"></textarea>
+         <button type="submit">Submit</button>
+      </form>
+   </div>
+</body>
+</html>
