@@ -77,6 +77,7 @@ elif battery_power >= 20:
 else:
    print('no battery power')
 
+
 # task 10
 user_age = int(input('Enter the age of user: '))
 chipta_olgan = True
