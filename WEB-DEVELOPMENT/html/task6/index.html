@@ -5,12 +5,65 @@
    <meta http-equiv="X-UA-Compatible" content="IE=edge">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title>Document</title>
+   <!-- ==================================== -->
+   <!-- STYLE STARTS -->
+   <!-- ==================================== -->
+   <style>
+      /* inline style <= point => 1000 */
+      /* id           <= point => 100 */
+      /* classname    <= point => 10 */
+      /* tagname      <= point => 1 */
+      .btn{
+         background-color: yellow; /* point => 10 */
+      }
+      button.btn{
+         background-color: aqua; /* point => 1+10 */
+      }
+      /*    PSEUDO-CLASSSES */
+      a:link {
+         /* used when this link is not clikced yet */
+         color: blue
+      }
+      a:visited {
+         /* used when this link is already clicked */
+         color: red
+      }
+      a:active {
+         /* used when when mouse on, when active */
+         color: black;
+      }
+      a:focus {
+         /* usually on inputs. on focus */
+         border: 2px solid #213212;
+      }
+      a:last-child {
+         /* last child of parent */
+         text-decoration: underline;
+      }
+      a:first-child {
+         /* first child of parent */
+         font-weight: bold;
+      }
+      a:hover {
+         /* when mouse hover */
+         font-size: 20px;
+      }
+      a:nth-child(2) {
+         /* 2nd child of parent */
+         background-color: lightgray;
+      }
+      a:nth-child(odd) {
+         /* odd child of parent */
+         padding: 10px;
+      }
+   </style>
+   <!-- ==================================== -->
+   <!-- STYLE ENDS -->
+   <!-- ==================================== -->
 </head>
 <body>
-   <div>
-      <p></p>
-   </div>
+   <button class="btn">Click me</button>
 
-   
+   <a href="https://youtube.com"></a>
 </body>
 </html>
