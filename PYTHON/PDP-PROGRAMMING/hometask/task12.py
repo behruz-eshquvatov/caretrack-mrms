@@ -88,3 +88,4 @@ elif user_age < 18 and chipta_olgan and otasi_bilan:
    print('You can enter, but with parents')
 else:
    print('Sorry, cant let you enter')
+
