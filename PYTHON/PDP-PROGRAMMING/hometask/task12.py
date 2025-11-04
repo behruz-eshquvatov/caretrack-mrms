@@ -1,59 +1,59 @@
-# # task 1
-# a = int(input('Enter the number'))
-# if a > 100:
-#    print('BIG')
-# else:
-#    print('Number')
+# task 1
+a = int(input('Enter the number'))
+if a > 100:
+   print('BIG')
+else:
+   print('Number')
 
-# # task 2
-# age = int(input('Enter your age: '))
-# if age > 18:
-#    print('adult-osmir')
-# else:
-#    print('kichik-minor')
+# task 2
+age = int(input('Enter your age: '))
+if age > 18:
+   print('adult-osmir')
+else:
+   print('kichik-minor')
 
-# # task 3:
-# password = input('Enter the password:')
-# if len(password) >= 8:
-#    print('strong')
-# else:
-#    print('weak')
+# task 3:
+password = input('Enter the password:')
+if len(password) >= 8:
+   print('strong')
+else:
+   print('weak')
 
-# # task 4
-# devideble_5 = int(input('Enter the number:')) 
-# if devideble_5 % 5 is 0: 
-#    print('Devideble')
-# else:
-#    print('Not devideble')
+# task 4
+devideble_5 = int(input('Enter the number:')) 
+if devideble_5 % 5 is 0: 
+   print('Devideble')
+else:
+   print('Not devideble')
 
-# # task 5
-# score = int(input('Enter the score:'))
-# if score>=70:
-#    print('Distinction')
-# elif score >=55:
-#    print('Merit')
-# elif score >= 40:
-#    print('Pass')
-# else:
-#    print('Fail')
+# task 5
+score = int(input('Enter the score:'))
+if score>=70:
+   print('Distinction')
+elif score >=55:
+   print('Merit')
+elif score >= 40:
+   print('Pass')
+else:
+   print('Fail')
 
-# # task 6
-# a = int(input('Enter the number: '))
-# b = int(input('Enter the number: '))
+# task 6
+a = int(input('Enter the number: '))
+b = int(input('Enter the number: '))
 
-# if a == b:
-#    print('Equal')
-# elif a>b:
-#    print(f"{a} is greater")
-# else:
-#    print(f"{b} is greater")
+if a == b:
+   print('Equal')
+elif a>b:
+   print(f"{a} is greater")
+else:
+   print(f"{b} is greater")
 
-# # task 7
-# ism = input('Enter your name: ')
-# if "b" in ism.lower():
-#    print('Your name contain "b"')
-# else:
-#    print('Good Name')
+# task 7
+ism = input('Enter your name: ')
+if "b" in ism.lower():
+   print('Your name contain "b"')
+else:
+   print('Good Name')
 
 # task 8
 wanted_numb = 7
