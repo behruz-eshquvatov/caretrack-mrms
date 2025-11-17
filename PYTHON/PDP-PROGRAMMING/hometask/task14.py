@@ -21,19 +21,24 @@
 
 
 # task 15
-ls = ['Audi', 'Toyota', 'Mazda', "Volvo", 'Lada']
+# ls = ['Audi', 'Toyota', 'Mazda', "Volvo", 'Lada']
 
-for word in ls:
-   if word[-1] == 'a':
-      print(word, end=', ')
+# for word in ls:
+#    if word[-1] == 'a':
+#       print(word, end=', ')
       
 # task 16
-all_words = []
 seen_words = set([])
+all_words = list(seen_words)
 
 while True:
    enter_word = input('Enter the word: ')
    if enter_word.lower() == 'quit':
+      print('Game over')
       break
    elif enter_word in seen_words:
+      print(f'{enter_word} is duplicate')
+   else:
       seen_words.add(enter_word)
+      all_words = list(seen_words)
+      print(all_words)
