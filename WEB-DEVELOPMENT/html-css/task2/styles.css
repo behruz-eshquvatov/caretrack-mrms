@@ -1,0 +1,48 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+a{
+   color: white;
+   text-decoration: none;
+}
+
+header,
+nav {
+   background-color: #333333;
+   padding: 20px;
+}
+
+header {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 20px;
+   position: fixed;
+   height: 100px;
+   left: 0;
+   top: 0;
+   right: 0;
+}
+header a, nav a{
+   font-size: 20px;
+   font-family: sans-serif;
+   text-transform: capitalize;
+}
+a:hover{
+   text-decoration: underline;
+}
+nav{
+   position: fixed;
+   left: 0;
+   top: 100px;
+   bottom: 0;
+   width: 300px;
+   display: flex;
+   flex-direction: column;
+   color: white;
+   font-family: sans-serif;
+   gap: 20px;
+}
