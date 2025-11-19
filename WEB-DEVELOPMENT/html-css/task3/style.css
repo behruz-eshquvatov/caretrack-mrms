@@ -1,0 +1,40 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: sans-serif;
+}
+
+.cards{
+   margin: 20px auto;
+   max-width: 1200px;
+   width: 100%;
+   border: 1px solid #ccc;
+   padding: 20px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 60px 30px;
+   flex-wrap: wrap;
+}
+.card{
+   flex-basis: calc(100% / 2 - 30px);
+   display: flex;
+   gap: 20px;
+   min-width: 400px;
+   width: 100%;
+}
+.card h2{
+   font-size: 20px;
+}
+.card p{
+   color: #00000080;
+   font-size: 12px;
+   margin-top: 12px;
+}
+.card img{
+   flex-shrink: 0;
+   width: 100px;
+   aspect-ratio: 1/1;
+   object-fit: contain;
+}
