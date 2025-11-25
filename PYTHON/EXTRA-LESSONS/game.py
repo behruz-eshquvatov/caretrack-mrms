@@ -3,15 +3,11 @@ import random
 ls_questions = [
     {
         "question": 'Type of sport: ',
-        "types": ["football", "box", "diving", 'basketball', "swimming"]
-    },
-    {
-        "question": 'Uzbek signer name: ',
-        "types": ["Sardor", "Ulug'bek", "Ozodbek", 'Otabek', "Alisher"]
+        "types": ["football", "box", 'basketball', "swimming", 'chess', 'volleyball', 'handball', 'ufc']
     },
     {
         "question": 'Country name: ',
-        "types": ["Japan", "Egipet", "Russia", 'Malaysia', "Australia"]
+        "types": ["Japan", "Egipet", "Russia", 'Malaysia', "Australia", 'uzbekistan', 'England', 'USA']
     },
 ]
 
@@ -36,8 +32,8 @@ while attempts > 0:
 
     found = False
     i = 0
-    for letter in random_answer:          # ← YOUR LOGIC
-        if letter == ask_question:        # ← compare single letters
+    for letter in random_answer:          
+        if letter == ask_question:        
             unknown_answer[i] = ask_question
             found = True
         i += 1
