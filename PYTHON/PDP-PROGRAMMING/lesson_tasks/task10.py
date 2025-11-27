@@ -48,3 +48,47 @@
 #    matn = input('Enter the text: ')
 #    if " " in matn:
       
+      
+# while True:
+#    req = int(input('Enter the number between 0 and 100: '))
+#    if req > 100:
+#       break
+#    elif req < 0:
+#       continue
+#    else: 
+#       print(req)
+
+# for n in range(0, 100):
+#    if n % 2 == 0:
+#       if n == 11:
+#          continue
+#       elif n == 33:
+#          break
+#       else: 
+#          print(n)
+
+# for n in range(0, 101):
+#    if n % 5 == 0 and n % 10 != 0:
+#       continue
+#    elif n == 75:
+#       break
+#    else:
+#       print(n)
+
+# data = ['apple', '', 'banana', 'cherry', 'exit', 'date']
+# for i in data:
+#    if i == '':
+#       continue
+#    elif i == 'exit':
+#       break
+#    else: 
+#       print(i)
+      
+while True:
+   password_req = input('Enter the password (Please more than 6): ')
+   if password_req == 'quit':
+      break
+   elif len(password_req) < 6:
+      continue
+   else:
+      print('successfully get it!')
