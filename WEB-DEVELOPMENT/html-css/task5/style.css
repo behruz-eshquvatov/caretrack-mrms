@@ -1,0 +1,94 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+.container {
+   height: 100dvh;
+   background-color: #333;
+   display: flex;
+   gap: 20px;
+   padding: 20px;
+}
+
+.container>.left-side {
+   flex-grow: 1;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+
+.container>.main-side {
+   flex-grow: 4;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+
+.container>.left-side>div {
+   flex-grow: 1;
+   background-color: coral;
+}
+
+.container>.main-side>.top-side {
+   flex-grow: 1;
+   display: flex;
+   gap: 20px;
+}
+
+.container>.main-side>.top-side>div {
+   flex-grow: 1;
+   background-color: coral;
+}
+
+.container>.main-side>.bottom-side {
+   flex-grow: 2;
+   display: flex;
+   gap: 20px;
+}
+
+.container>.main-side>.bottom-side>.left-side {
+   display: flex;
+   gap: 20px;
+   flex-direction: column;
+   flex-grow: 2;
+}
+
+.container>.main-side>.bottom-side>.left-side>.top-side {
+   flex-grow: 1;
+   display: flex;
+   gap: 20px;
+}
+
+.container>.main-side>.bottom-side>.left-side>.bottom-side {
+   flex-grow: 1;
+   display: flex;
+   gap: 20px;
+}
+
+.container>.main-side>.bottom-side>.left-side>.bottom-side>div:first-child {
+   background-color: coral;
+   flex-grow: 2;
+}
+
+.container>.main-side>.bottom-side>.left-side>.bottom-side>div:last-child {
+   background-color: coral;
+   flex-grow: 1;
+}
+
+
+.container>.main-side>.bottom-side>.left-side>.top-side>div:first-child {
+   background-color: coral;
+   flex-grow: 1;
+}
+
+.container>.main-side>.bottom-side>.left-side>.top-side>div:last-child {
+   background-color: coral;
+   flex-grow: 2;
+}
+
+.container>.main-side>.bottom-side>.right-side {
+   flex-grow: 1;
+   background-color: coral;
+}
