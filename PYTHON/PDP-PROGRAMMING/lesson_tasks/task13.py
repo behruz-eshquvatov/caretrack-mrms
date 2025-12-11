@@ -82,3 +82,40 @@ ls_words = ['apple', 'banana', 'cherries', 'date', 'fig', 'grape']
 for word in ls_words:
     longest_word = reduce(lambda x, y: x if len(x) > len(y) else y, ls_words)
 print(longest_word)
+
+# task 15
+reverse = (lambda s: s[::-1])('salom')
+print(reverse)
+
+# task 16
+n = 5
+# couneter = lambda ls: list(map(lambda el: el if el > n else ls.pop(el), ls))
+c = 0
+couneter = (lambda ls: list(filter(lambda el: el > n, ls)))([1, 10, 12, 213, 12, 5, 221])
+print(len(couneter))
+
+# task 17
+tp = ('hello', 'world', 'python', 'programming', 'laman')
+
+sorted_tp = tuple(sorted(tp, key= lambda x: x[1]))
+print(sorted_tp)
+
+
+# task 18
+updated_ls = lambda ls: list(filter(lambda x: len(x) > 5, ls))
+print(updated_ls(['apple', '', 'banana', 'cherry', '', 'date']))
+
+# task 19
+checker = lambda s: True if s % 3 == 0 and s % 5 == 0 else False
+print(checker(15))
+print(checker(7))
+
+# task 20
+
+ls_discounts = lambda prices: list(map(lambda x: x * 0.8 if x > 100 else x, prices))
+print(ls_discounts([150, 80, 200, 50, 120]))
+
+
+i = 10
+for i in range(1,10):
+    print(i)
