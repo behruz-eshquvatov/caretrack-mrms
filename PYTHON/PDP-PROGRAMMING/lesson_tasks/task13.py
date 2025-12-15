@@ -115,7 +115,18 @@ print(checker(7))
 ls_discounts = lambda prices: list(map(lambda x: x * 0.8 if x > 100 else x, prices))
 print(ls_discounts([150, 80, 200, 50, 120]))
 
+# task 21
+strings = (lambda s, w: f"{s}-{w}")('salom', 'Dior')
+print(strings)
 
-i = 10
-for i in range(1,10):
-    print(i)
+# task 22
+ls_words = lambda words: list(filter(lambda x: x == x[::-1], words))
+print(ls_words(['qovoq', 'pumpkin', 'lol']))
+
+# task 24
+difference = lambda a, b: a - b if a > b else b - a
+print(difference(1, -1))
+
+# task 25
+over100square = lambda ls: list(filter(lambda n: n*n > 100, ls))
+print(over100square([10, 2, 5, 12]))
