@@ -130,3 +130,16 @@ print(difference(1, -1))
 # task 25
 over100square = lambda ls: list(filter(lambda n: n*n > 100, ls))
 print(over100square([10, 2, 5, 12]))
+
+# 
+numbers = (1, 2, 3, 4, 5, 6, 3, 2, 2)
+print(numbers.count(2))
+print(numbers.index(5))
+
+# 
+n = [1,2,3]
+count = 0
+for numb in n:
+    if type(numb) == int:
+        count += 1
+print(count)
