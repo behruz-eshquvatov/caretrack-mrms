@@ -1,0 +1,267 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: "Work Sans", sans-serif;
+}
+
+header {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background-color: #74C69D;
+   padding: 25px 10%;
+
+}
+
+header ul {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 30px;
+}
+
+header ul li {
+   list-style: none;
+}
+
+header ul li a {
+   color: white;
+   text-decoration: none;
+   font-size: 20px;
+   line-height: 1.25;
+}
+
+h2 {
+   font-weight: 700;
+   line-height: 125%;
+   letter-spacing: 5px;
+   text-align: center;
+   text-transform: uppercase;
+   color: #74C69D;
+   margin-top: 58px;
+   margin-bottom: 16px;
+}
+
+h1 {
+   font-weight: 700;
+   font-size: 40px;
+   line-height: 125%;
+   text-align: center;
+   margin-bottom: 20px;
+}
+
+p {
+   font-size: 20px;
+   line-height: 125%;
+   text-align: center;
+   margin-bottom: 78px;
+}
+
+.cards {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 0 10%;
+   margin-bottom: 135px;
+}
+
+.card {
+   max-width: 340px;
+   box-shadow: 3px 4px 12px 1px #00000040;
+   flex-grow: 1;
+   text-align: center;
+   padding: 46px 30px;
+   border-radius: 5px;
+}
+
+.subtitle {
+   font-weight: 400;
+   font-size: 15px;
+   line-height: 125%;
+}
+
+.price {
+   font-weight: 700;
+   font-size: 40px;
+   line-height: 125%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 8px;
+}
+
+.price span {
+   font-weight: 400;
+   font-size: 15px;
+   line-height: 125%;
+   color: #21252980;
+}
+
+.card p {
+   font-size: 15px;
+   line-height: 125%;
+   text-align: center;
+   color: #21252980;
+   margin-top: 10px;
+}
+
+ul {
+   margin-top: 52px;
+   display: flex;
+   flex-direction: column;
+   gap: 12px;
+   align-items: start;
+}
+
+ul li {
+   font-size: 15px;
+   color: #212529;
+   line-height: 125%;
+   text-align: center;
+   list-style: none;
+}
+
+button {
+   font-size: 20px;
+   padding: 12px 30px;
+   line-height: 125%;
+   background: #212529;
+   color: white;
+   border-radius: 5px;
+   margin-top: 45px;
+   border: none;
+}
+footer{
+   padding: 50px 10%;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background: #74C69D;
+}
+footer div{
+   color: white;
+}
+/* Tablet styles */
+@media (max-width: 1024px) {
+    .cards {
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center;
+        padding: 0 5%;
+    }
+    
+    .card {
+        max-width: 300px;
+        flex-basis: calc(50% - 30px);
+    }
+    
+    header {
+        padding: 20px 5%;
+    }
+    
+    footer {
+        padding: 40px 5%;
+    }
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 5%;
+        justify-content: start;
+        align-items: start;
+    }
+    
+    header ul {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    h1 {
+        font-size: 32px;
+        padding: 0 5%;
+    }
+    
+    p {
+        padding: 0 5%;
+        margin-bottom: 50px;
+    }
+    
+    .cards {
+        flex-direction: column;
+        gap: 30px;
+        padding: 0 5%;
+        margin-bottom: 80px;
+    }
+    
+    .card {
+        max-width: 100%;
+        flex-basis: 100%;
+        width: 100%;
+    }
+    
+    footer {
+        flex-direction: column-reverse;
+        gap: 30px;
+        text-align: center;
+        padding: 40px 5%;
+    }
+    
+    footer div {
+        order: 1;
+    }
+    
+    footer img {
+        order: 2;
+    }
+}
+
+/* Small mobile styles */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 28px;
+    }
+    
+    h2 {
+        font-size: 16px;
+        margin-top: 40px;
+        margin-bottom: 12px;
+    }
+    
+    p {
+        font-size: 18px;
+        margin-bottom: 40px;
+    }
+    
+    .card {
+        padding: 30px 20px;
+    }
+    
+    button {
+        width: 100%;
+        padding: 15px 30px;
+    }
+    
+    header ul li a {
+        font-size: 18px;
+    }
+}
+
+/* Large desktop adjustments */
+@media (min-width: 1440px) {
+    .cards {
+        padding: 0 15%;
+    }
+    
+    header {
+        padding: 25px 15%;
+    }
+    
+    footer {
+        padding: 50px 15%;
+    }
+}
