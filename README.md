@@ -1,6 +1,8 @@
 # CareTrack MRMS
 
-CareTrack MRMS is a full-stack Medical Record Management System for the BTEC Unit 25 assignment brief. It supports clinic staff managing doctors, patients and diagnosis records with role-based access control and a MongoDB-backed Express API.
+CareTrack is a coursework application for managing clinic records. The React client uses an Express API with role-based access control. MongoDB stores the patient, doctor, and diagnosis records.
+
+Run `npm install` from the repository root. Copy the example environment files for the client and server, configure a development database and JWT secret, then run `npm run dev`. Use synthetic data for demonstrations.
 
 ## Repository Structure
 
